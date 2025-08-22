@@ -5,8 +5,8 @@ export default function Button({ className = '', as: Comp = 'button', children, 
   return (
     <Comp
       className={cn(
-        'inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold shadow-sm',
-        'bg-indigo-600 text-white hover:bg-indigo-500 active:bg-indigo-700',
+        'inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold shadow-soft',
+        'bg-pasture-accent text-white hover:bg-pasture-accentDark active:bg-[#8C5E32]',
         'transition-transform duration-200 hover:-translate-y-0.5',
         className
       )}

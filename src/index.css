@@ -2,8 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Smooth scrolling for hash links */
-html { scroll-behavior: smooth; }
+/* Put custom base styles inside a layer and avoid @apply for fonts */
+@layer base {
+  html { scroll-behavior: smooth; }
 
-/* Nice selection color */
-::selection { background: #e0e7ff; }
+  body {
+    background: #fdf6ec;      /* warm cream */
+    color: #4a2c2a;           /* earthy text */
+    font-family: Georgia, "Times New Roman", serif;
+  }
+
+  /* Serif headings w/ warm ink color */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #3d2b20;
+  }
+
+  ::selection { background: #fcd9b6; color: #3d2b20; }
+}

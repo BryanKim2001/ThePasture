@@ -3,7 +3,12 @@ import cn from '../utils/cn';
 
 export default function Card({ className = '', children }) {
   return (
-    <div className={cn('rounded-2xl bg-white/70 backdrop-blur shadow-lg border border-white/40', className)}>
+    <div
+      className={cn(
+        'rounded-xl2 bg-pasture-paper/90 backdrop-blur-sm shadow-soft border border-[#E7DCCB]',
+        className
+      )}
+    >
       {children}
     </div>
   );
